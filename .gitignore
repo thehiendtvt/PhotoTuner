@@ -1,0 +1,20 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+pubspec.lock
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+.DS_Store
+
+# Android (được tạo tự động bởi GitHub Actions bằng `flutter create`)
+android/
+.gradle/
+local.properties
+*.jks
+*.keystore
